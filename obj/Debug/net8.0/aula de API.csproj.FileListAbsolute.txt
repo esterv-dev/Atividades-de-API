@@ -1,0 +1,32 @@
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\appsettings.json
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\aula de API.exe
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\aula de API.deps.json
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\aula de API.runtimeconfig.json
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\aula de API.dll
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\aula de API.pdb
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\486952624\Documents\aula de API\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.csproj.AssemblyReference.cache
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.AssemblyInfoInputs.cache
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.AssemblyInfo.cs
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.csproj.CoreCompileInputs.cache
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets\msbuild.aula de API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets\msbuild.build.aula de API.props
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.aula de API.props
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.aula de API.props
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\staticwebassets.pack.json
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\scopedcss\bundle\aula de API.styles.css
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de .5B6BD2F1.Up2Date
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.dll
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\refint\aula de API.dll
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.pdb
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\aula de API.genruntimeconfig.cache
+C:\Users\486952624\Documents\aula de API\obj\Debug\net8.0\ref\aula de API.dll
